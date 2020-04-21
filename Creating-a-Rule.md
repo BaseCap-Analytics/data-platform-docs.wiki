@@ -1,6 +1,6 @@
 ### Creating a Rule
 1. Click on "Standards" on the left side toolbar.
-1. Click on the “+” icon button on the top left corner or the page.
+1. Click on the “+” icon button on the top left corner or the page.  
 ![image](https://user-images.githubusercontent.com/46539024/79809391-537af700-833e-11ea-9c06-b83901ac0bf4.png)  
 1. Name the Rule (e.g. Zip Code Check, Tax ID Check, etc.)
 ![image](https://user-images.githubusercontent.com/46539024/79809399-5b3a9b80-833e-11ea-8980-2d0a0f0d576f.png)
