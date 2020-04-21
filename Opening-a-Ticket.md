@@ -1,5 +1,7 @@
 ### Opening a Ticket
 1. Click on the Investigations tab on a Data Quality Report to initiate the ticketing process.  
+![image](https://user-images.githubusercontent.com/46539024/79919135-c4ccaf80-83fb-11ea-998a-add58904a3fd.png)
+
 ![image](https://user-images.githubusercontent.com/46539024/79810185-74444c00-8340-11ea-8866-fbc1ab7787f4.png)
 1. Click on the “Open Investigation” button.
 1. Type in a name for the issue and click the “+” icon button.  
