@@ -15,5 +15,6 @@
 
 ### [Ticketing / Issue Remediation](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Ticketing---Issue-Remediation)
 *   [Opening a Ticket](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Opening-a-Ticket)
+*   [Auto-Bucketing](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Auto-Bucketing)
 
 ### [Support and Contact Information](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Support-and-Contact-Information)
