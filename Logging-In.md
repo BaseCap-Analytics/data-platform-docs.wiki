@@ -12,6 +12,6 @@ Upon execution of the application, the login screen will appear, and the user wi
 ![image](https://user-images.githubusercontent.com/46539024/79808946-43aee300-833d-11ea-9ff8-0649471b4625.png)
 1. Upon successful completion of the authentication process, users will be directed to the homepage of the application.
 ![image](https://user-images.githubusercontent.com/46539024/79808956-4ad5f100-833d-11ea-8a69-145091d9500f.png)
-1. Users can navigate the application by utilizing the sections on the left side column.
+1. Users can navigate the application by utilizing the sections on the left-side column.
 ![image](https://user-images.githubusercontent.com/46539024/79913114-13c11780-83f1-11ea-8231-100c1c773d0c.png)
 
