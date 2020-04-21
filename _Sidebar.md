@@ -14,5 +14,6 @@
 *   [Viewing a Report](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Report)
 
 ### [Ticketing / Issue Remediation](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Ticketing---Issue-Remediation)
+*   [Opening a Ticket](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Opening-a-Ticket)
 
 ### [Support and Contact Information](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Support-and-Contact-Information)
