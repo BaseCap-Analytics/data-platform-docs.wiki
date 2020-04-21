@@ -2,7 +2,7 @@
 ### [Logging In](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Logging-In)
 ### [Connections](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Connections)
 *   [Creating a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Connection)
-*   [Managing a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Managing-a-Connection)
+*   [Editing a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Editing-a-Connection)
 *   [Removing a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Connection)
 
 ### [Rule Standards](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Rule-Standards)
