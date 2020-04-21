@@ -8,4 +8,4 @@ Only the user who created the connection may remove a connection.
 ![image](https://user-images.githubusercontent.com/46539024/79915352-d1013e80-83f4-11ea-968c-39b256b09a9a.png)
 1. The connection will now be deleted from the application.
 
-**Note: Removing/Deleting a connection will also invalidate Rule Templates and Data Sources attached to the deleted connection**
+**Note: Removing a connection will also invalidate rule standards and data sources attached to the deleted connection**
