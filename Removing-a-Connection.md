@@ -1,4 +1,4 @@
-### Removinga Connection
+### Removing a Connection
 
 Only the user who created the connection may remove a connection.  
 
