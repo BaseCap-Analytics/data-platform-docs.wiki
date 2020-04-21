@@ -6,3 +6,4 @@
 *   [Removing a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Connection)
 
 ### [Data Quality Reports](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Data-Quality-Reports)
+*   [Viewing a Report](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Report)
