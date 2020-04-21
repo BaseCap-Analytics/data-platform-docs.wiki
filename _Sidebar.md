@@ -4,6 +4,8 @@
 *   [Creating a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Connection)
 *   [Removing a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Connection)
 
+### [Sources](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Sources)
+
 ### [Rule Standards](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Rule-Standards)
 *   [Creating a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Rule)
 *   [Editing a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Editing-a-Rule)
