@@ -5,6 +5,7 @@ Upon execution of the application, the login screen will appear, and the user wi
 
 ### Login Instructions
 1. Click on the Login button.
+![image](https://user-images.githubusercontent.com/46539024/79913044-f8eea300-83f0-11ea-9f31-fdb7e349640f.png)
 1. Users will be prompted for login credentials.  Login credentials will be provided by their admin.
 ![image](https://user-images.githubusercontent.com/46539024/79808930-3abe1180-833d-11ea-9962-5db3969658bd.png)
 1. The user will be prompted for their password to authenticate access to the application.
