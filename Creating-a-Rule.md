@@ -1,14 +1,20 @@
 ### Creating a Rule
-1. Click on "Standards" on the left side toolbar.
+1. Click on "Standards" on the left side toolbar.  
+![image](https://user-images.githubusercontent.com/46539024/79916137-386bbe00-83f6-11ea-8206-98b0ba662d6b.png)
 1. Click on the “+” icon button on the top left corner or the page.  
 ![image](https://user-images.githubusercontent.com/46539024/79809391-537af700-833e-11ea-9c06-b83901ac0bf4.png)  
 1. Name the Rule (e.g. Zip Code Check, Tax ID Check, etc.)
-![image](https://user-images.githubusercontent.com/46539024/79809399-5b3a9b80-833e-11ea-8980-2d0a0f0d576f.png)
+![image](https://user-images.githubusercontent.com/46539024/79916187-4c172480-83f6-11ea-8e04-a8c104176755.png)
 1. Provide a detailed description of the rule.
-1. Select a rule template from the “Statements” section. 
-1. Populate the Column Name and Value.
+![image](https://user-images.githubusercontent.com/46539024/79916219-576a5000-83f6-11ea-99ef-849cb3c9e02d.png)
+1. Select a rule template from the “Statements” section.   
+![image](https://user-images.githubusercontent.com/46539024/79916239-63561200-83f6-11ea-8efa-b1777f371038.png)
+1. Populate the Column Name and Value.  
+![image](https://user-images.githubusercontent.com/46539024/79916262-6e10a700-83f6-11ea-9a41-3aefb7db7e10.png)
 1. Select the logical operator from the “+” icon button.
-![image](https://user-images.githubusercontent.com/46539024/79809410-62fa4000-833e-11ea-8840-abb69ee7ea3f.png)
-1. Click the “Save Rule” button.
+![image](https://user-images.githubusercontent.com/46539024/79916285-7832a580-83f6-11ea-9c49-62dcb3aafbd6.png)
+1. Click the “Save Rule” button.  
+![image](https://user-images.githubusercontent.com/46539024/79916309-81237700-83f6-11ea-9450-76d1f60b47d9.png)
 1. The logic will be added to the rule.
-**Note:  The naming convention associated with a column title does not have to match any column names in the data source to provide users flexibility on describing data generically.  **
+
+**Note:  The naming convention associated with a column title does not have to match any column names in the data source to provide users flexibility on describing data generically.**
