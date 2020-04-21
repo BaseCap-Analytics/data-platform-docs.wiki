@@ -15,7 +15,7 @@
 ![image](https://user-images.githubusercontent.com/46539024/79912626-4e768000-83f0-11ea-9bfa-971ddb27ef58.png)
 1. Enter your Username and Password.
 ![image](https://user-images.githubusercontent.com/46539024/79912651-5a624200-83f0-11ea-800a-e5469eafb587.png)
-1. Select the permission groups and user(s) you would like to permission database access.
+1. Select the permission group(s) you would like to permission database access.
 ![image](https://user-images.githubusercontent.com/46539024/79912707-736af300-83f0-11ea-80e9-ad31cab33131.png)
 1. Click the “Submit” button to connect to the database.   
 ![image](https://user-images.githubusercontent.com/46539024/79912754-8a114a00-83f0-11ea-9431-6d0780140812.png)
