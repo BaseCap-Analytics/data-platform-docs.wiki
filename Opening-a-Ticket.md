@@ -17,5 +17,5 @@
 ![image](https://user-images.githubusercontent.com/46539024/79919000-87682200-83fb-11ea-8ef1-763bf1fda847.png)
 1. Select the System: Azure Dev Ops, Jira, Service Now, HP Quality Center, Visual Studio Team Services  
 ![image](https://user-images.githubusercontent.com/46539024/79919044-96e76b00-83fb-11ea-813c-e005634e679d.png)
-1. Click on the “Update” button to refresh the ticket’s information 
+1. Click on the “Update” button to refresh the ticket’s information.   
 ![image](https://user-images.githubusercontent.com/46539024/79919093-b383a300-83fb-11ea-83ed-7539a5a1afda.png)
