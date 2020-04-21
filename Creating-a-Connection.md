@@ -1,6 +1,5 @@
 ### Creating a Connection
-1. Click on the “+” icon button on the top right corner of the page.
-
+1. Click on the “+” icon button on the top right corner of the page.   
 ![image](https://user-images.githubusercontent.com/46539024/79809164-d8b1dc00-833d-11ea-977c-386a37151e4b.png)  
 1. All fields are required to successfully connect to a database unless you are using the “Advanced Connection String” option.  The submit button will not be available until all requirements are met.
 ![image](https://user-images.githubusercontent.com/46539024/79809167-de0f2680-833d-11ea-8902-19a7d32c3139.png)
