@@ -30,3 +30,5 @@ The following **logical operators** are currently supported for rule creation:
 1. Length Equal To
 1. Is Not Repeating Digits
 1. Is Not Consecutive Digits
+
+![image](https://user-images.githubusercontent.com/46539024/79916921-8a611380-83f7-11ea-9fb2-0afc0df06f86.png)
