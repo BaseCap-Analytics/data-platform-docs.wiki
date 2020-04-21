@@ -1,4 +1,4 @@
-### Managing a Source
+### Editing a Connection
 *  Users can edit rule mappings in a data source by clicking on the manage button on the Connections landing page.   
 ![image](https://user-images.githubusercontent.com/46539024/79809788-617d4780-833f-11ea-88e0-4748b6f4b73a.png)
 
