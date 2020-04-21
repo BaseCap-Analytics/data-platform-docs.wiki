@@ -7,6 +7,7 @@
 ### [Rule Standards](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Rule-Standards)
 *   [Creating a Rule Standard](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Rule)
 *   [Editing a Rule Standard](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Editing-a-Rule)
+*   [Removing a Rule Standard](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Rule)
 
 ### [Data Quality Reports](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Data-Quality-Reports)
 *   [Viewing a Report](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Report)
