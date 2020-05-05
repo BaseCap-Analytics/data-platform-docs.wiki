@@ -1,7 +1,7 @@
 Users may access the application from the web link (URL) provided to them by their system administrator.
 Upon execution of the application, the login screen will appear, and the user will be asked to provide their login credentials.
 
-![Login](https://user-images.githubusercontent.com/46539024/79808818-ed41a480-833c-11ea-8a9b-5c61c6f4e171.png)
+![Capture](https://user-images.githubusercontent.com/46539024/81025281-2c471e00-8e44-11ea-99a9-9a292fbd1fd1.PNG)
 
 ### Login Instructions
 1. Click on the Login button.   
