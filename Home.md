@@ -1,3 +1,3 @@
 The User Reference Guide contains information necessary for business and technology users of the BaseCap Data Validator software to successfully navigate the features and functionality of the platform.
 
-![Login](https://user-images.githubusercontent.com/46539024/79808818-ed41a480-833c-11ea-8a9b-5c61c6f4e171.png)
+![Capture](https://user-images.githubusercontent.com/46539024/81025281-2c471e00-8e44-11ea-99a9-9a292fbd1fd1.PNG)
