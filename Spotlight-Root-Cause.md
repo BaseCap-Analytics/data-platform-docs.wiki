@@ -1,9 +1,9 @@
-# Feature Purpose:
+## Feature Purpose
 To perform root-cause analysis, investigate the “Spotlight” section, which appears on the upper left side of the Report Dashboard right beneath the “Quality Score”. This section can tell you what is causing your data problems – which standards/rules are being violated and which columns are violating your business rules. 
 
 
 
-# How to view “Spotlight” 
+## How to view “Spotlight” 
 1. Load file
 1. Create rules 
 1. Map rules to file 
