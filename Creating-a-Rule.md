@@ -18,3 +18,8 @@
 1. The logic will be added to the rule.
 
 **Note:  The naming convention associated with a column title does not have to match any column names in the data source to provide users flexibility on describing data generically.**
+
+###Reconciliation Rules
+The reconciliation feature in the Platform allows you to check whether a values in a field change or do not change from run to run.  To create reconciliation rules, select the "Run over run must change" or "Run over run must not change" in the middle dropdown of a basic rule fragment.
+
+![](https://user-images.githubusercontent.com/63613582/107712370-4e08e780-6c97-11eb-973d-c41d8ec45589.png)
