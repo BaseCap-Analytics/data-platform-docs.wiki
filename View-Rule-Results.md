@@ -5,4 +5,4 @@ From the Standards page, when you click on a Standard name, you will be able to 
 
 Clicking on ![](https://user-images.githubusercontent.com/63613582/107712706-ddae9600-6c97-11eb-8f6d-99a037d88223.png) will take you to a page where you can view how that standard is mapped for that particular data source.
 
-Clicking on the "Standard" tab at the top will allow you to modify the standard.
+Clicking on the "Edit Standard" tab at the top will allow you to modify the standard.
