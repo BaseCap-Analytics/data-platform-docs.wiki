@@ -19,7 +19,7 @@
 *   [Spotlight Root Cause](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Spotlight-Root-Cause)
 
 ### Work Groups and Permissions
-*   [Work Groups]
+*   [Work Groups](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Work-Groups)
 *   Managing Permissions
 
 ### [Support and Contact Information](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Support-and-Contact-Information)
