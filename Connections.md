@@ -1,10 +1,10 @@
-The Connections page of the application allows users to connect to internal or external databases.
+The Connections page of the application allows users to connect to internal or external databases or data stores.
 
-The screen displays all the database links created by the user in the application.  All database connections created by a user will be displayed on this screen.
+The screen displays all the links created by the user in the application.
 
 Users can navigate to/from and edit this segment of the application at any time.  
 
-The application currently supports connectivity to the following data types:
+The application currently supports connectivity to the following connection types:
 
 1. SQLServer
 1. Oracle
