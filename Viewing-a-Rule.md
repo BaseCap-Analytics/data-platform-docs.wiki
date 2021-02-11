@@ -1,5 +1,5 @@
 ### Viewing Rule Results Across Data Sources
-From the Standards page, when you click on a Standard name, you will be able to see a list of all data sources where that standard is mapped.  The page will also tell you how many failures the rule has for each data source, plus some other statistics.
+From the Standards page, when you click on ![](https://user-images.githubusercontent.com/63613582/107713404-27e44700-6c99-11eb-9d11-d420708fa0ea.png), you will be able to see a list of all data sources where that standard is mapped.  The page will also tell you how many failures the rule has for each data source, plus some other statistics.
 
 ![](https://user-images.githubusercontent.com/63613582/107712638-c079c780-6c97-11eb-95c3-7a678c922095.png)
 
