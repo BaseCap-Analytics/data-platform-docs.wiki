@@ -14,7 +14,7 @@
 
 ### [Data Quality Reports](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Data-Quality-Reports)
 *   [Viewing a Report](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Report)
-*   [Spotlight Root Cause]
+*   [Spotlight Root Cause](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Spotlight-Root-Cause)
 
 
 ### [Support and Contact Information](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Support-and-Contact-Information)
