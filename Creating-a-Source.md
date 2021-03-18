@@ -1,4 +1,4 @@
-# Creating a Source from SFTP File Server or Blob Storage
+## Creating a Source from SFTP File Server or Blob Storage
 
 1. Click on "Connections" on the left-side menu.
 1. Click on the name of the connection where you would like to add your source from.
@@ -9,7 +9,7 @@
 1. Select if the source has a header row (most likely does), define the value separator (usually comma "," or pipe "|"), edit the file name with a wildcard variable if needed, and select the archive action (defaulted to move).
 1. Click "Confirm Source Details". Once the source is added, you should be taken back to the "Connections" screen.
 
-# Creating a Source from a Database
+## Creating a Source from a Database
 
 1. Click on "Connections" on the left-side menu.
 1. Click on the name of the connection where you would like to add your source from.
