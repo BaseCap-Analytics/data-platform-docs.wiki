@@ -11,7 +11,7 @@
 *  Select the alert that you would like to edit by clicking on the "Alerts" heading. 
 ![image](https://user-images.githubusercontent.com/46539024/79918141-d6ad5300-83f9-11ea-8807-3b8f55937c7c.png)
 
-*  Select the settings and ETL logic that you would like to edit by clicking on the "Settings" heading. 
+*  Select the settings that you would like to edit by clicking on the "Settings" heading. This section includes source description, business impact, priority, source configurations, data refresh configurations (active monitoring or scheduled refresh) and reconciliation rules configuration.
 ![image](https://user-images.githubusercontent.com/46539024/79918308-212ecf80-83fa-11ea-82be-c80a02cb5898.png)
 
 *  Select the permission settings that you would like to edit by clicking on the "Permissions" heading. 
