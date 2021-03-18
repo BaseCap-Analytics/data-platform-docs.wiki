@@ -1,8 +1,8 @@
-The Rule Standards page of the application allows users to design business rules and data quality checks through an easy to navigate workflow.
+The Rule Standards page of the application allows users to create business rules and data quality checks through an easy-to-navigate workflow.
 
 The screen displays all the data quality rules created by the user in the application.  
 
-Users can navigate to/from and edit this segment of the application at any time. The Rules Standards is linked to a Data Source. 
+Users can navigate to/from and edit this segment of the application at any time. Each rule standard could be mapped to multiple data sources. 
 
 The following **data types** are currently supported for rule creation:
 
