@@ -11,8 +11,5 @@ Upon execution of the application, the login screen will appear, and the user wi
 1. The user will be prompted for their password to authenticate access to the application.
 ![image](https://user-images.githubusercontent.com/46539024/79808946-43aee300-833d-11ea-9ff8-0649471b4625.png)
 1. Upon successful completion of the authentication process, users will be directed to the homepage of the application.
-![image](https://user-images.githubusercontent.com/46539024/79808956-4ad5f100-833d-11ea-8a69-145091d9500f.png)
+![image](https://user-images.githubusercontent.com/45692484/111691832-1bf22480-8805-11eb-851c-f3785814026e.png)
 1. Users can navigate to any section of the application upon successful login.
-
-![image](https://user-images.githubusercontent.com/46539024/79913114-13c11780-83f1-11ea-8231-100c1c773d0c.png)
-
