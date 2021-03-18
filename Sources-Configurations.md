@@ -1,5 +1,5 @@
 ### Sources Configurations
-*  Users can edit rule mappings in a data source by clicking on the manage button on the Connections landing page.   
+*  Users can edit rule mappings in a data source by clicking on the manage button on the Sources landing page.   
 ![image](https://user-images.githubusercontent.com/45692484/108270776-e55db700-713d-11eb-9b15-892c97d24292.png)
 
 *  Select the rule that you would like to edit by clicking on the "Standards" heading. 
