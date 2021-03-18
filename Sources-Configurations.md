@@ -6,7 +6,7 @@
 ![image](https://user-images.githubusercontent.com/46539024/79917952-846c3200-83f9-11ea-8a31-544aaa4dd9c5.png)
 
 *  Edit the column information and data types by clicking on the "Columns" heading. 
-![image](https://user-images.githubusercontent.com/46539024/79918029-9f3ea680-83f9-11ea-9bf9-625987d614a9.png)
+![image](https://user-images.githubusercontent.com/45692484/111695873-f0be0400-8809-11eb-9f76-6b7bd051b61b.png)
 
 *  Select the alert that you would like to edit by clicking on the "Alerts" heading. 
 ![image](https://user-images.githubusercontent.com/46539024/79918141-d6ad5300-83f9-11ea-8807-3b8f55937c7c.png)
