@@ -12,7 +12,7 @@
 ![image](https://user-images.githubusercontent.com/46539024/79918141-d6ad5300-83f9-11ea-8807-3b8f55937c7c.png)
 
 *  Select the settings that you would like to edit by clicking on the "Settings" heading. This section includes source description, business impact, priority, source configurations, data refresh configurations (active monitoring or scheduled refresh) and reconciliation rules configuration.
-![image](https://user-images.githubusercontent.com/46539024/79918308-212ecf80-83fa-11ea-82be-c80a02cb5898.png)
+![image](https://user-images.githubusercontent.com/45692484/111696638-ebad8480-880a-11eb-8a3d-d0e6f7b121c0.png)
 
 *  Select the permission settings that you would like to edit by clicking on the "Permissions" heading. 
 ![image](https://user-images.githubusercontent.com/46539024/79918367-428fbb80-83fa-11ea-9988-53e89e3d47dc.png)
