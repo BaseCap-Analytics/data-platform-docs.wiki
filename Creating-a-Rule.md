@@ -9,9 +9,9 @@
 ![image](https://user-images.githubusercontent.com/46539024/79916219-576a5000-83f6-11ea-99ef-849cb3c9e02d.png)
 1. Select a rule template from the “Statements” section.   
 ![image](https://user-images.githubusercontent.com/46539024/79916239-63561200-83f6-11ea-8efa-b1777f371038.png)
-1. Populate the Column Name and Value.  
+1. Populate the required information needed for the rule.
 ![image](https://user-images.githubusercontent.com/46539024/79916262-6e10a700-83f6-11ea-9a41-3aefb7db7e10.png)
-1. Select the logical operator from the “+” icon button.
+1. You may select additional logical operators from the “+” icon button if needed.
 ![image](https://user-images.githubusercontent.com/46539024/79916285-7832a580-83f6-11ea-9c49-62dcb3aafbd6.png)
 1. Click the “Save Rule” button.  
 ![image](https://user-images.githubusercontent.com/46539024/79916309-81237700-83f6-11ea-9450-76d1f60b47d9.png)
