@@ -11,12 +11,12 @@
 *   [Removing a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Rule)
 *   [Mapping a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Mapping-A-Rule)
 
+### [Sources Configurations](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Sources-Configurations)
+
 ### Data Quality Reports
 *   [Viewing a Report](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Report)
 *   [Report Details](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Report-Details)
 *   [Spotlight Root Cause](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Spotlight-Root-Cause)
-*   [Sources Configurations](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Sources-Configurations)
-
 
 ### Workflows
 
