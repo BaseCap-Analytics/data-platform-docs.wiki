@@ -1,5 +1,5 @@
 ### Creating a Rule
-1. Click on "Standards" on the left side toolbar.  
+1. Click on "Standards" on the left-side menu. 
 ![image](https://user-images.githubusercontent.com/46539024/79916137-386bbe00-83f6-11ea-8206-98b0ba662d6b.png)
 1. Click on the “+” icon button on the top left corner or the page.  
 ![image](https://user-images.githubusercontent.com/46539024/79809391-537af700-833e-11ea-9c06-b83901ac0bf4.png)  
