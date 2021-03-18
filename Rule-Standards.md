@@ -25,7 +25,6 @@ The following **logical operators** are currently supported for rule creation:
 1. Greater Than or Equal To (>=)
 1. Less Than (<)
 1. Less Than or Equal To (<=)
-1. Is Unique
 1. Is Empty
 1. Is Not Empty
 1. Length Equal To
