@@ -13,6 +13,7 @@
 ![image](https://user-images.githubusercontent.com/46539024/79916262-6e10a700-83f6-11ea-9a41-3aefb7db7e10.png)
 1. You may select additional logical operators from the “+” icon button if needed.
 ![image](https://user-images.githubusercontent.com/46539024/79916285-7832a580-83f6-11ea-9c49-62dcb3aafbd6.png)
+1. Select Permissions. At least one permission group must be given some level of access before you can save the rule.
 1. Click the “Save Rule” button.  
 ![image](https://user-images.githubusercontent.com/46539024/79916309-81237700-83f6-11ea-9450-76d1f60b47d9.png)
 1. The logic will be added to the rule.
