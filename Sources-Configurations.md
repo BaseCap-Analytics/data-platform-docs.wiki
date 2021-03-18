@@ -2,9 +2,6 @@
 *  Users can edit rule mappings in a data source by clicking on the manage button on the Sources landing page.   
 ![image](https://user-images.githubusercontent.com/45692484/111695231-3deda600-8809-11eb-81df-4ae2ae726f61.png)
 
-*  Select the rule that you would like to edit by clicking on the "Standards" heading. 
-![image](https://user-images.githubusercontent.com/46539024/79917935-7cac8d80-83f9-11ea-9528-933eda04ef5a.png)
-
 *  Select the filter that you would like to edit by clicking on the "Filters" heading. 
 ![image](https://user-images.githubusercontent.com/46539024/79917952-846c3200-83f9-11ea-8a31-544aaa4dd9c5.png)
 
