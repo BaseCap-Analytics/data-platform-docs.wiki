@@ -2,8 +2,10 @@
 *   [Quick Start](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Quick-Start)
 
 ### [Logging In](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Logging-In)
+
 ### [Connections](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Connections)
 *   [Creating a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Connection)
+*   [Creating a Source](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Source)
 
 ### [Rule Standards](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Rule-Standards)
 *   [Creating a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Rule)
