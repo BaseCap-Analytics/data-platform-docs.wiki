@@ -2,7 +2,7 @@
 
 1. Click on "Connections" on the left-side menu.
 1. Click on the name of the connection where you would like to add your source from.
-![image](https://user-images.githubusercontent.com/45692484/112531762-55cfa780-8d7e-11eb-94cd-89bb338f45f2.png)
+![image](https://user-images.githubusercontent.com/45692484/112532239-f6be6280-8d7e-11eb-8190-8f1c6c4293d6.png)
 1. Click on the "Add Sources" button.
 ![image](https://user-images.githubusercontent.com/45692484/112531923-90d1db00-8d7e-11eb-968a-9db4a9e483dd.png)
 1. Click on the folder (and sub-folder(s)) your source is located in.
