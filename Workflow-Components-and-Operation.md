@@ -16,6 +16,13 @@ When creating Workflows, you must select Data Sources that are already set up in
 The Run ETL button will manually trigger the designated ETL. In our above instance, this would trigger the ETL circled in #5.
 
 ### 4. Min DQ Score & Status
-
 When a Data Source has a report run, the status will display as “Complete” in green (as shown in the screenshot). The Data Quality Score for that report run will also display. The ‘Min DQ Score’ is a threshold that a source’s quality score must surpass in order to auto-trigger the ETL. In the above example, the report score did not surpass the threshold which is indicated by the Score being highlighted in red.
 * If a Data Source is used multiple times in either the same Workflow or in different Workflows, the Min DQ score will be the same for every instance where that Data Source is present within all Workflows. In other words, if the same Data Source is found in two different Workflows, and you change the Min DQ Score on one of them, it will automatically update the other with the same Min DQ Score.
+
+### 5. ETL
+This shows the ETL Pipeline that is designated to trigger if the following conditions are met:
+* To have an ETL Auto Trigger:
+> i.	A report is generated on a new Batch file that hasn’t yet auto triggered the ETL (Batches further explained in #8),
+> ii.	The report’s data quality score surpasses the Min DQ Score threshold, and
+> iii.	Any dependent conditions are met. In the above instance, there are no other dependent conditions for the circled ETL ‘AmultiPerfPipe_copy4’, so this ETL did auto trigger. In the example just to the right, there is a dependency on three DataSource files that need to complete successfully with scores that surpass their respective Min DQ Scores before the ETL ‘AmultiPerfPipe_copy3’ would auto trigger.
+* If the Run ETL button mentioned in #3 were pressed, it would trigger the designated ETL
