@@ -27,3 +27,11 @@ This shows the ETL Pipeline that is designated to trigger if the following condi
     * Any dependent conditions are met. In the above instance, there are no other dependent conditions for the circled ETL ‘AmultiPerfPipe_copy4’, so this ETL did auto-trigger. In the example just to the right, there is a dependency on three DataSource files that need to complete successfully with scores that surpass their respective Min DQ Scores before the ETL ‘AmultiPerfPipe_copy3’ would auto-trigger.
 
 * If the Run ETL button mentioned in #3 were pressed, it would trigger the designated ETL
+
+### 6. Dependency Icon Status
+Where some ETLs are dependent on other ETLs completing first, dependency lines and icons are displayed. In the above example, there are two ETLs that must run successfully before the ETL ‘AmultiPerfPipe_copy5’ would auto-trigger. The example above shows that one of these conditions has been met, noted with a green check icon, and another one has not been met, noted with a red ‘X’.
+* There are four reasons why there could be a red X to indicate why a dependency hasn’t been met. 
+    * All files for a particular batch haven’t yet been run for the ETL to trigger.
+    * The Min DQ Score was not surpassed by one of the Data Sources, therefore the ETL would not auto trigger.
+    * The platform has triggered an ETL, (either automatically or manually) and is waiting for the ETL to finish processing before updating the status, which if successful, would turn the red ‘X’ into a green check, (status described in # 7).
+    * The ETL triggered and failed during processing, in which case the status would say ‘Failed’.
