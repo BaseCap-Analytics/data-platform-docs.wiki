@@ -15,3 +15,7 @@ When creating Workflows, you must select Data Sources that are already set up in
 ### 3. Run ETL Trigger
 The Run ETL button will manually trigger the designated ETL. In our above instance, this would trigger the ETL circled in #5.
 
+### 4. Min DQ Score & Status
+
+When a DataSource has a report run, the status will display as “Complete” in green (as shown in the screenshot). The Data Quality Score for that report run will also display. The ‘Min DQ Score’ is a threshold that a source’s quality score must surpass in order to auto-trigger the ETL. In the above example, the report score did not surpass the threshold which is indicated by the Score being highlighted in red.
+* If a DataSource is used multiple times in either the same Workflow or in different Workflows, the Min DQ score will be the same for every instance where that DataSource is present within all Workflows. In other words, if the same DataSource is found in two different Workflows, and you change the Min DQ Score on one of them, it will automatically update the other with the same Min DQ Score.
