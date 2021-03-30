@@ -13,5 +13,5 @@ When creating Workflows, you must select Data Sources that are already set up in
 * This parameter name can also be found in the Settings tab in the Manage screen for any Source.
 
 ### 3. Run ETL Trigger
-The Run ETL button will manually trigger the designated ETL. In our above instance, this would trigger the ETL circled in # 5.
+The Run ETL button will manually trigger the designated ETL. In our above instance, this would trigger the ETL circled in #5.
 
