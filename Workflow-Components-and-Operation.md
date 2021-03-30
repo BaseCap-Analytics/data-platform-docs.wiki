@@ -22,10 +22,10 @@ When a Data Source has a report run, the status will display as “Complete” i
 ### 5. ETL
 This shows the ETL Pipeline that is designated to trigger if the following conditions are met:
 * To have an ETL Auto Trigger:
-> i.	A report is generated on a new Batch file that hasn’t yet auto triggered the ETL (Batches further explained in #8),
+    * i.	A report is generated on a new Batch file that hasn’t yet auto-triggered the ETL (Batches further explained in #8),
 
 > ii.	The report’s data quality score surpasses the Min DQ Score threshold, and
 
-> iii.	Any dependent conditions are met. In the above instance, there are no other dependent conditions for the circled ETL ‘AmultiPerfPipe_copy4’, so this ETL did auto trigger. In the example just to the right, there is a dependency on three DataSource files that need to complete successfully with scores that surpass their respective Min DQ Scores before the ETL ‘AmultiPerfPipe_copy3’ would auto trigger.
+> iii.	Any dependent conditions are met. In the above instance, there are no other dependent conditions for the circled ETL ‘AmultiPerfPipe_copy4’, so this ETL did auto-trigger. In the example just to the right, there is a dependency on three DataSource files that need to complete successfully with scores that surpass their respective Min DQ Scores before the ETL ‘AmultiPerfPipe_copy3’ would auto-trigger.
 
 * If the Run ETL button mentioned in #3 were pressed, it would trigger the designated ETL
