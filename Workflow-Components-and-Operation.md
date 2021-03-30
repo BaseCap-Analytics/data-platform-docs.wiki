@@ -11,4 +11,5 @@ The Schedule Run Time is used in conjunction with the Alerts. Alerts can be set 
 When creating Workflows, you must select Data Sources that are already set up in the platform. These Data Sources will also be found in the Sources tab in the blue left-hand navigation pane. The highlighted portion in the above screenshot is the parameter that is used when setting up an ETL so the ETL knows which file to process when triggered.
 
 a. If you click on the parameter name which is highlighted, it will automatically save to your clipboard
+
 b. This parameter name can also be found in the Settings tab in the Manage screen for any Source.
