@@ -3,6 +3,7 @@ The Workflows feature allows for ETLs to be automatically triggered with depende
 
 ## Workflow Components and Operation
 The bulleted numbers below correspond with the numbered callouts in the below screenshot.
+![image](https://user-images.githubusercontent.com/45692484/113173105-12aa8400-9217-11eb-824e-472c57abaf0f.png)
 
 ### 1. Scheduled Run Time
 The Schedule Run Time is used in conjunction with the Alerts. Alerts can be set to send specified users an email notification if the last ETL in a Workflow doesn’t trigger by the designated Scheduled Run Time. In the above screenshot, the last ETL in the example Workflow would be ‘AmultiPerfPipe_copy5’.
