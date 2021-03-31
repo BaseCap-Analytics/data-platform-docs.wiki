@@ -56,16 +56,13 @@ The History tab displays a list of all the Batch files for that particular Workf
 When a file is picked up by the platform and a report is generated, if it’s a new Batch, (e.g. a new date) that the platform hasn’t recorded before, the UI (User Interface) will reset all of the Workflow statuses and Quality Scores to reflect the Statuses and Quality Scores for only reports that have run for that Batch. 
 
 Only files with the same characters that are replacing the asterisk (*) will be able to be part of the same Batch. For example, say the below two sources have been set up in the Platform and have been built into the same Workflow.
-
-Source 1 name in Platform	ABC*
-Source 2 name in Platform	XYZ*
+* Source 1 name in Platform: ABC*
+* Source 2 name in Platform: XYZ*
 
 If files with the below two names are picked up by the platform, they would be part of the same Batch.
-
-Same Batch	ABC12_15_2021
-Same Batch	XYZ12_15_2021
+* ABC12_15_2021
+* XYZ12_15_2021
 
 If files with the below two names are picked up by the platform, they would not be part of the same Batch. Two separate Batches would be created. Whichever of the two files was picked up by the platform last would be the Batch that the UI would reflect.
-
-Not same batch	ABC12_15_21
-Not same batch	XYZ12_16_21
+* ABC12_15_2021
+* XYZ12_16_2021
