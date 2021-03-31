@@ -66,3 +66,8 @@ If files with the below two names are picked up by the platform, they would be p
 If files with the below two names are picked up by the platform, they would not be part of the same Batch. Two separate Batches would be created. Whichever of the two files was picked up by the platform last would be the Batch that the UI would reflect.
 * ABC12_15_2021
 * XYZ12_16_2021
+
+Batch history does reset after a certain number of occurrences. For monthly files, it resets after ten, and for daily files, it resets after one month. If a batch has already auto-triggered an ETL, that ETL will not be able to be triggered by that same batch again.
+
+### 9. Edit
+Clicking the Edit button allows a user to change, add, or remove any of the Data Sources, ETLs, and Min DQ Score thresholds, which includes adding additional dependencies.
