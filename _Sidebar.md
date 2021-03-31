@@ -22,7 +22,7 @@
 
 ### Workflows
 *   [Workflow Components and Operation](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Workflow-Components-and-Operation)
-*   [Creating a Workflow]https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Workflow
+*   [Creating a Workflow](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Workflow)
 
 ### Work Groups and Permissions
 *   [Work Groups](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Work-Groups)
