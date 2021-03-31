@@ -10,7 +10,8 @@
 2. Type in what you want the Workflow to be named and then select a Provider Instance from the dropdown.
 ![image](https://user-images.githubusercontent.com/45692484/113176059-18559900-921a-11eb-9935-11e277c75cfc.png)
 
-3. The time selection at the top of the below screenshot is the time that you would like notifications to be sent to designated persons if the ETLs Workflows aren’t triggered by this time. Select one source and one ETL from the two drop-downs, and edit the Min DQ Score if desired.
+3. The time selection at the top of the below screenshot is the time that you would like notifications to be sent to designated persons if the ETLs Workflows aren’t triggered by this time.
+Select one source and one ETL from the two drop-downs, and edit the Min DQ Score if desired.
 ![image](https://user-images.githubusercontent.com/45692484/113176120-24d9f180-921a-11eb-939b-a34edf5e4de2.png)
 
 4. To add parent or child dependencies, or to create an ETL trigger dependent on multiple Sources, click the various plus signs “+” circled in the below screenshot.
