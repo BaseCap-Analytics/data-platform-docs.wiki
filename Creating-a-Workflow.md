@@ -11,6 +11,7 @@
 ![image](https://user-images.githubusercontent.com/45692484/113176059-18559900-921a-11eb-9935-11e277c75cfc.png)
 
 3. The time selection at the top of the below screenshot is the time that you would like notifications to be sent to designated persons if the ETLs Workflows aren’t triggered by this time.
+
 Select one source and one ETL from the two drop-downs, and edit the Min DQ Score if desired.
 ![image](https://user-images.githubusercontent.com/45692484/113176120-24d9f180-921a-11eb-939b-a34edf5e4de2.png)
 
