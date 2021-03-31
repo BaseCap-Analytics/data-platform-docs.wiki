@@ -45,3 +45,27 @@ The Status indicates if any dependencies are still required before an ETL is tri
     * An ETL has triggered and is awaiting completion. One of the following two statuses will display once an ETL has completed.
 * ‘Failed’ will display as the status if an ETL pipeline has failed, (for example an ETL Pipeline triggered in Azure Data Factory and failed for any reason, that status will display in the platform as ‘Failed’)
 * ‘Success’ will display if the ETL pipeline completed successfully. A status of Success is required for a dependent ETL to auto-trigger.
+
+### 8. History
+The History tab displays a list of all the Batch files for that particular Workflow. Data Sources that are part of a workflow must have an asterisk wildcard (*) in the name, otherwise it cannot be selected in a Workflow. This asterisk wildcard generally replaces a date that changes from day-to-day. The characters that this asterisk wildcard is replacing denote the Batch.
+* If a Data Source is set up with the following name ‘ServicerFile*’ the below three files would be picked up by the platform. What is replacing the asterisk (*) will be what designates the Batch
+    * ServicerFile10.21.2022
+    * ServicerFile10.22.2022
+    * ServicerFile10.23.2022
+
+When a file is picked up by the platform and a report is generated, if it’s a new Batch, (e.g. a new date) that the platform hasn’t recorded before, the UI (User Interface) will reset all of the Workflow statuses and Quality Scores to reflect the Statuses and Quality Scores for only reports that have run for that Batch. 
+
+Only files with the same characters that are replacing the asterisk (*) will be able to be part of the same Batch. For example, say the below two sources have been set up in the Platform and have been built into the same Workflow.
+
+Source 1 name in Platform	ABC*
+Source 2 name in Platform	XYZ*
+
+If files with the below two names are picked up by the platform, they would be part of the same Batch.
+
+Same Batch	ABC12_15_2021
+Same Batch	XYZ12_15_2021
+
+If files with the below two names are picked up by the platform, they would not be part of the same Batch. Two separate Batches would be created. Whichever of the two files was picked up by the platform last would be the Batch that the UI would reflect.
+
+Not same batch	ABC12_15_21
+Not same batch	XYZ12_16_21
