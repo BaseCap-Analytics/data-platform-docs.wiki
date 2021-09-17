@@ -7,7 +7,7 @@
 *   [Creating a Connection](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Connection)
 *   [Creating a Source](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Source)
 
-### [Rule Standards](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Rule-Standards)
+### [Policies](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Policies)
 *   [Creating a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Policy)
 *   [Viewing a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Policy)
 *   [Removing a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Polciy)
