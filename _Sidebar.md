@@ -10,7 +10,7 @@
 ### [Rule Standards](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Rule-Standards)
 *   [Creating a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Policy)
 *   [Viewing a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Policy)
-*   [Removing a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Rule)
+*   [Removing a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Polciy)
 *   [Mapping a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Mapping-A-Policy)
 
 ### [Sources Configurations](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Sources-Configurations)
