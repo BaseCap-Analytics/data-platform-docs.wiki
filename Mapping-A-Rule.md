@@ -1,8 +1,11 @@
-### Mapping a Rule to a Data Source
-Once you have created a rule standard you can now map it to a data source.  Go to the Sources page and select "Manage" for the data source you would like to map the standard to.  If this is the first standard mapping, there will be a button in the center of the page.  If standards have already been mapped, you will need to click on the ![](https://user-images.githubusercontent.com/63613582/107713583-90cbbf00-6c99-11eb-937f-6b9474ffbaed.png) button.
+### Mapping a policy to a Data Source
+Once you have created a policy you can now map it to a data source.  Go to the Sources page and select "Manage" for the data source you would like to map the policy to.  If this is the first policy mapping for the source, there will be a button in the center of the page.  If standards have already been mapped, you will need to click on the ![](https://user-images.githubusercontent.com/63613582/107713583-90cbbf00-6c99-11eb-937f-6b9474ffbaed.png) button.
 
 Select the standard you wish to map. On the next screen, drag and drop fields from your data source into the rule.
 
 ![](https://user-images.githubusercontent.com/63613582/107713679-cc668900-6c99-11eb-9f89-c3e90a9a99f7.png)
 
-Click on Apply Rule. 
+Click on "Apply Rule".
+
+### ### Suggestions 
+After clicking on "Create New Mapping", you will also see a link for Show Suggestions.  The Platform will analyze your data and provide you with potential policies that may be relevant for the data set.  Once you select any of these, the Platform will also pre-populate the policy template with fields from your data.  You simply have to review and click "Apply Rule".
