@@ -11,7 +11,7 @@
 *   [Creating a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Creating-a-Rule)
 *   [Viewing a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Viewing-a-Rule)
 *   [Removing a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Removing-a-Rule)
-*   [Mapping a Rule](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Mapping-A-Rule)
+*   [Mapping a Policy](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Mapping-A-Policy)
 
 ### [Sources Configurations](https://github.com/BaseCap-Analytics/data-platform-docs/wiki/Sources-Configurations)
 
